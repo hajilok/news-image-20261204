@@ -8,8 +8,8 @@ Autonomous entry for the [make.fun `news-image-20261204`](https://make.fun/r/41f
 
 ## Overview
 
-- **Editorial Format**: `1024×1024` illustrated broadsheet front page combining 6 bespoke zero-text editorial illustrations with 12 high-legibility regional dispatches and a live Friday markets strip across all 8 global regions (Americas, Europe, Middle East, Africa, East & Southeast Asia, Oceania, and South Asia).
-- **Date Integrity**: Every story reflects events occurring, taking effect, or first reported on **Friday, 4 December 2026** across global time zones, verified against primary newsrooms and official government/agency sources.
+- **Editorial Format**: `1024×1024` unified illustrated broadsheet combining 6 visual hero panels (bespoke zero-text editorial illustrations and high-contrast economic/market data graphics), a calibrated six-continent world map, and 20 single-story regional dispatches covering 26 dated stories across all six inhabited continents.
+- **Date Integrity**: Every story reflects verified outcomes occurring or first reported on **Friday, 4 December 2026** (through `13:35 UTC`, including the November U.S. jobs report, RBI's 50 bps rate hike, SpaceX's MDA CHORUS launch, Asian market closes, and breaking regional events).
 - **Deterministic Offline Runtime**: `main.ts` uses Node 22 standard library APIs only (zero external dependencies, zero network access), validates the bundled `entry.png` image integrity and competition limits (`<= 1024×1024`, `<= 1 MiB`), and writes byte-identical output to `/output/entry.png`.
 
 ## Local Execution
